@@ -1,0 +1,30 @@
+{
+  "selection_rule": "validation BERTScore F1, then ROUGE-L F1",
+  "selected_checkpoint": "C:\\Users\\Win11Pro\\Documents\\15_ai_data\\natural language\\Project\\codex\\models\\checkpoints\\checkpoint-4310",
+  "candidates": [
+    {
+      "checkpoint": "C:\\Users\\Win11Pro\\Documents\\15_ai_data\\natural language\\Project\\codex\\models\\checkpoints\\checkpoint-4310",
+      "bertscore_precision": 0.9156087040901184,
+      "bertscore_recall": 0.8919112682342529,
+      "bertscore_f1": 0.9028008580207825,
+      "rouge_l_f1": 0.7639672880039107,
+      "examples": 861
+    },
+    {
+      "checkpoint": "C:\\Users\\Win11Pro\\Documents\\15_ai_data\\natural language\\Project\\codex\\models\\checkpoints\\checkpoint-3879",
+      "bertscore_precision": 0.9152182936668396,
+      "bertscore_recall": 0.8909347653388977,
+      "bertscore_f1": 0.9021244049072266,
+      "rouge_l_f1": 0.7622346907799824,
+      "examples": 861
+    },
+    {
+      "checkpoint": "C:\\Users\\Win11Pro\\Documents\\15_ai_data\\natural language\\Project\\codex\\models\\checkpoints\\checkpoint-3448",
+      "bertscore_precision": 0.9151356220245361,
+      "bertscore_recall": 0.8902101516723633,
+      "bertscore_f1": 0.9016622304916382,
+      "rouge_l_f1": 0.762252423653925,
+      "examples": 861
+    }
+  ]
+}
